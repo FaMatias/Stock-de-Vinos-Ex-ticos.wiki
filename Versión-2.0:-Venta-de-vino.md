@@ -1,0 +1,8 @@
+La segunda y actual versión de la aplicación es una app de venta de vino online, que tiene las siguientes características:
+
+Ofrece un catálogo de vinos de diferentes regiones, tipos y precios, con información detallada sobre cada producto, como el nombre, la bodega, la denominación de origen, el año, la graduación, el color, el aroma, el sabor, el maridaje y la valoración de los usuarios.
+Permite a los usuarios registrarse, iniciar sesión, navegar por el catálogo, filtrar y ordenar los vinos según sus preferencias, ver los detalles de cada vino, añadirlo al carrito, eliminarlo del carrito, modificar la cantidad, ver el subtotal, introducir su dirección, seleccionar el método de envío, pagar con mercadopago, ver el historial de pedidos, ver el estado de su pedido, recibir notificaciones sobre el envío y el reparto, y valorar el producto y el servicio.
+Utiliza una base de datos Firebase para almacenar y gestionar los datos de los usuarios, los productos, los pedidos y los pagos, así como para enviar notificaciones push a los dispositivos.
+Integra la API de mercadopago para procesar los pagos de forma segura y sencilla, usando tarjetas de crédito o débito, o dinero en cuenta.
+Tiene una interfaz de usuario atractiva y amigable, que sigue las pautas de diseño de Material Design, y que se adapta a diferentes tamaños y orientaciones de pantalla.
+Permite al usuario cambiar el idioma de la aplicación entre español e inglés.
